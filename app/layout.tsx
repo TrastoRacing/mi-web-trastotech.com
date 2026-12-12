@@ -10,15 +10,6 @@ export const metadata: Metadata = {
   title: 'TrastoTech — Antonio Sancho, Técnico de Sistemas',
   description:
     'Antonio "Trasto" Sancho Valencia. Profesional de TI con más de 10 años de experiencia en sistemas, CPD, automatización, contenedores y self-hosting. Madrid y remoto.',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
-    ],
-    apple: '/apple-icon.png',
-  },
 }
 
 export const viewport: Viewport = {
