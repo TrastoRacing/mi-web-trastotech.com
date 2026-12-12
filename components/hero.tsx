@@ -84,10 +84,16 @@ export function Hero() {
           <div className="relative w-full px-6 py-14">
             <BashFeed />
           </div>
-          <p className="absolute bottom-4 left-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+          <p
+            aria-hidden="true"
+            className="absolute bottom-4 left-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground"
+          >
             uptime: 10+ años
           </p>
-          <p className="absolute top-4 right-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+          <p
+            aria-hidden="true"
+            className="absolute top-4 right-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground"
+          >
             node://trasto
           </p>
         </div>

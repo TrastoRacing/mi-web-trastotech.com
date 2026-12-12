@@ -1,4 +1,5 @@
 import { BrandMark } from './brand-mark'
+import { MobileNav } from './mobile-nav'
 
 const links = [
   { href: '#perfil', label: 'Perfil' },
@@ -29,13 +30,16 @@ export function SiteHeader() {
             </a>
           ))}
         </nav>
-        <a
-          href="#contacto"
-          className="flex items-center gap-2 rounded-sm border border-primary/40 bg-primary/10 px-3 py-1.5 font-mono text-xs uppercase tracking-widest text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
-        >
-          <span className="size-1.5 rounded-full bg-current" aria-hidden="true" />
-          Contacto
-        </a>
+        <div className="flex items-center gap-2">
+          <a
+            href="#contacto"
+            className="flex items-center gap-2 rounded-sm border border-primary/40 bg-primary/10 px-3 py-1.5 font-mono text-xs uppercase tracking-widest text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+          >
+            <span className="size-1.5 rounded-full bg-current" aria-hidden="true" />
+            Contacto
+          </a>
+          <MobileNav links={links} />
+        </div>
       </div>
     </header>
   )
