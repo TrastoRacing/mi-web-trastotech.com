@@ -1,5 +1,21 @@
 import { ContactActions } from './contact-actions'
 import { SectionLabel } from './section-label'
+import { GitHubIcon, LinkedInIcon } from './social-icons'
+
+const SOCIAL_LINKS = [
+  {
+    name: 'GitHub',
+    href: 'https://github.com/TrastoRacing',
+    label: 'GitHub de TrastoTech (abre en una nueva pestaña)',
+    icon: GitHubIcon,
+  },
+  {
+    name: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/antonio-sancho-valencia-10399637b/',
+    label: 'LinkedIn de Antonio Sancho Valencia (abre en una nueva pestaña)',
+    icon: LinkedInIcon,
+  },
+]
 
 export function Contact() {
   return (
@@ -23,11 +39,29 @@ export function Contact() {
 export function SiteFooter() {
   return (
     <footer>
-      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 border-x px-4 py-8 font-mono text-xs text-muted-foreground md:flex-row md:px-6">
+      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 border-x px-4 py-8 font-mono text-xs text-muted-foreground md:flex-row md:items-center md:px-6">
         <p>
           <span className="text-foreground">TrastoTech</span> — Antonio Sancho Valencia
         </p>
-        <p>Madrid, España · {new Date().getFullYear()}</p>
+        <div className="flex flex-wrap items-center gap-4">
+          <nav aria-label="Redes sociales" className="flex items-center gap-1.5">
+            {SOCIAL_LINKS.map(({ name, href, label, icon: Icon }) => (
+              <a
+                key={name}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                title={name}
+                className="inline-flex size-8 items-center justify-center rounded-sm border border-transparent text-muted-foreground transition-colors hover:border-border hover:bg-secondary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                <Icon className="size-4" />
+              </a>
+            ))}
+          </nav>
+          <span className="hidden h-3.5 w-px bg-border sm:inline-block" aria-hidden="true" />
+          <p>Madrid, España · {new Date().getFullYear()}</p>
+        </div>
       </div>
     </footer>
   )
