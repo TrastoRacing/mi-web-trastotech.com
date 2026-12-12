@@ -1,3 +1,4 @@
+import { BrandMark } from './brand-mark'
 import { ContactActions } from './contact-actions'
 import { SectionLabel } from './section-label'
 import { GitHubIcon, LinkedInIcon } from './social-icons'
@@ -40,8 +41,11 @@ export function SiteFooter() {
   return (
     <footer>
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 border-x px-4 py-8 font-mono text-xs text-muted-foreground md:flex-row md:items-center md:px-6">
-        <p>
-          <span className="text-foreground">TrastoTech</span> — Antonio Sancho Valencia
+        <p className="inline-flex items-center gap-2">
+          <BrandMark className="size-4 shrink-0 text-primary" />
+          <span>
+            <span className="text-foreground">TrastoTech</span> — Antonio Sancho Valencia
+          </span>
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <nav aria-label="Redes sociales" className="flex items-center gap-1.5">
