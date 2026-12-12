@@ -10,7 +10,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between border-x px-4 md:px-6">
         <a href="#top" className="font-mono text-sm font-medium tracking-tight">
-          trasto<span className="text-primary">/</span>tech
+          TrastoTech
         </a>
         <nav aria-label="Principal" className="hidden items-center gap-8 md:flex">
           {links.map((link) => (

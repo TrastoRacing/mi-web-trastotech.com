@@ -36,7 +36,7 @@ export function SiteFooter() {
     <footer>
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 border-x px-4 py-8 font-mono text-xs text-muted-foreground md:flex-row md:px-6">
         <p>
-          trasto<span className="text-primary">/</span>tech — Antonio Sancho Valencia
+          <span className="text-foreground">TrastoTech</span> — Antonio Sancho Valencia
         </p>
         <p>Madrid, España · {new Date().getFullYear()}</p>
       </div>
