@@ -26,7 +26,7 @@ export function Homelab() {
       <div className="mx-auto grid max-w-7xl border-x lg:grid-cols-12">
         <div className="relative min-h-96 overflow-hidden border-b lg:col-span-7 lg:border-b-0 lg:border-r">
           <Image
-            src="/images/homelab.png"
+            src="/images/homelab.webp"
             alt="Rack de servidores de un homelab con LEDs de estado encendidos en una habitación oscura"
             fill
             sizes="(min-width: 1024px) 58vw, 100vw"
