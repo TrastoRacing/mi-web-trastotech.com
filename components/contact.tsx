@@ -1,7 +1,5 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ContactActions } from './contact-actions'
 import { SectionLabel } from './section-label'
-
-const CONTACT_EMAIL = 'contacto@trastotech.com'
 
 export function Contact() {
   return (
@@ -15,16 +13,7 @@ export function Contact() {
           <p className="max-w-md text-pretty leading-relaxed text-muted-foreground">
             Disponible para nuevos proyectos, en Madrid o en remoto. Respondo en menos de 24 horas.
           </p>
-          <a
-            href={`mailto:${CONTACT_EMAIL}`}
-            className="group inline-flex items-center gap-3 rounded-sm bg-primary px-6 py-4 font-mono text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
-          >
-            {CONTACT_EMAIL}
-            <ArrowUpRight
-              className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-              aria-hidden="true"
-            />
-          </a>
+          <ContactActions />
         </div>
       </div>
     </section>
