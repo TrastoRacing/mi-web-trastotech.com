@@ -1,11 +1,11 @@
 import { SectionLabel } from './section-label'
 
 const groups = [
-  { name: 'Sistemas operativos', items: ['Linux', 'Unix', 'OpenVMS'] },
+  { name: 'Sistemas operativos', items: ['Linux', 'Unix', 'OpenVMS', 'Windows'] },
   { name: 'Contenedores y orquestación', items: ['Docker', 'k8s', 'OpenShift', 'Portainer'] },
   { name: 'Automatización y scheduling', items: ['Ansible', 'Bash', 'Control-M', 'TIBCO', 'BONITA', 'Bhome'] },
   { name: 'Monitorización', items: ['Grafana', 'Splunk', 'Patrol', 'MRTG'] },
-  { name: 'Backup y gestión', items: ['EMC NetWorker', 'Jira'] },
+  { name: 'Backup y gestión', items: ['EMC NetWorker', 'Jira', 'Remedy'] },
 ]
 
 const allTools = groups.flatMap((group) => group.items)
