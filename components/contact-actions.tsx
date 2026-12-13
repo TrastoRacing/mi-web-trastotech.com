@@ -3,7 +3,8 @@
 import { ArrowUpRight, Check, Copy } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 
-// Split character codes prevent static scrapers from harvesting the address from SSR HTML or JS bundles.
+// Split character codes deter naive regex scrapers over SSR HTML and raw JS bundles.
+// Not a cryptographic defense: a bot executing JS or decoding fromCharCode can recover the address.
 const USER_CODES = [105, 110, 102, 111]
 const DOMAIN_CODES = [116, 114, 97, 115, 116, 111, 116, 101, 99, 104, 46, 99, 111, 109]
 
